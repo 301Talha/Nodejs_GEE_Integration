@@ -1,0 +1,21 @@
+{
+  "name": "agri-ndvi-shapefile",
+  "private": true,
+  "dependencies": {
+    "@google/earthengine": "^1.7.57",
+    "adm-zip": "^0.5.18",
+    "chart.js": "^4.6.4",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "leaflet": "^1.9.4",
+    "leaflet-draw": "^1.0.4",
+    "multer": "^1.4.5-lts.2",
+    "shapefile": "^0.6.6",
+    "shpjs": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0"
+  }
+}
